@@ -1,0 +1,75 @@
+Ex1:
+
+let media = 8;
+
+if (media >= 7) {
+  console.log("Aprovado");
+} else {
+  console.log("Reprovado");
+}
+
+
+Ex2:
+
+let nota = 6;
+
+if (nota >= 9) {
+  console.log("Excelente");
+} else if (nota >= 7) {
+  console.log("Bom");
+} else if (nota >= 5) {
+  console.log("Regular");
+} else {
+  console.log("Insuficiente");
+}
+
+Ex3:
+
+let numero = 7;
+
+if (numero % 2 === 0) {
+  console.log("Par");
+} else {
+  console.log("Ímpar");
+}
+
+Ex4:
+
+let saldo = 100;
+let valorProduto = 80;
+
+if (saldo >= valorProduto) {
+  console.log("Compra aprovada");
+} else {
+  console.log("Saldo insuficiente");
+}
+
+Ex5:
+
+let dia = 3;
+
+switch (dia) {
+  case 1:
+    console.log("Domingo");
+    break;
+  case 2:
+    console.log("Segunda-feira");
+    break;
+  case 3:
+    console.log("Terça-feira");
+    break;
+  case 4:
+    console.log("Quarta-feira");
+    break;
+  case 5:
+    console.log("Quinta-feira");
+    break;
+  case 6:
+    console.log("Sexta-feira");
+    break;
+  case 7:
+    console.log("Sábado");
+    break;
+  default:
+    console.log("Dia inválido");
+}
